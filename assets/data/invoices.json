@@ -1,0 +1,19 @@
+{
+  "invoices": [
+    {
+      "id": "a227b40a",
+      "amount": 100.0,
+      "currency": "USDC",
+      "description": "Test consulting fee",
+      "client_name": "Demo Client",
+      "client_email": null,
+      "created_at": "2026-02-04T08:56:36.884801",
+      "due_date": "2026-02-11T08:56:36.884801",
+      "status": "pending",
+      "payment_address": "0xf13c698e67091c7bc065eb94e211a2ae94559cd7",
+      "tx_hash": null,
+      "paid_at": null,
+      "notes": ""
+    }
+  ]
+}
